@@ -5,6 +5,8 @@
 Unity 6 (6000.6.2f1) ile yapılmış, tarayıcıda (WebGL) oynanan, üstten görünümlü 2D bulmaca-macera oyunu.
 Geliştirici: Enes Dolgun — Oyun Programlama dersi proje ödevi.
 
+🎮 **Tarayıcıda oyna:** https://enesdolgun10.itch.io/dungeon-escape-the-lost-key
+
 ## Projeyi açma ve çalıştırma
 1. Unity Hub → **Add project from disk** → bu `DungeonEscape` klasörünü seçin (Editor: 6000.6.2f1).
 2. Proje ilk kez açıldığında `Assets/Scenes/Main.unity` sahnesi otomatik kurulur
