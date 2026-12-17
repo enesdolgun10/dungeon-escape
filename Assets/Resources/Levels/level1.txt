@@ -1,0 +1,29 @@
+name: İlk Kaçış
+goal: Altın anahtarı bul, kilitli kapıyı E ile aç ve çıkış merdivenine ulaş.
+sign: Hareket için WASD veya ok tuşlarını kullan. ESC duraklatır, R bölümü yeniden başlatır.
+sign: Bu zindanda kapılar anahtarla açılır. Aşağı in ve altın anahtarı ara.
+sign: Mavi kristaller isteğe bağlıdır ama her biri +20 puan kazandırır!
+sign: Altın anahtarı al ve sağ taraftaki kilitli kapıya dön.
+sign: Kutuya doğru yürürsen onu itersin. Kutular çekilemez; sıkışırsan R ile baştan başla.
+sign: İksir 1 can verir. Canın zaten doluysa onu sonraya saklayabilirsin.
+sign: Kapıyı geçtin! Çıkış merdivenleri bu koridorun en sonunda.
+map:
+#t#####t#####t#####t######t#####t#####t#####t#
+#.?......#...............#....?..............#
+#........#......*........#...................#
+#..P.........................................#
+#........#...............#...............*...#
+#........#..?............#...................#
+###########################################.##
+#..*.....?...####..?.........................#
+#............####............................#
+#.k............C..............+..............#
+#............####............................#
+#............####...................?........#
+########################################K#####
+#...........#....*..............#.........?..#
+#...........#.........#.........#............#
+#..E........#.........#.........#............#
+#...........#.........#.........#............#
+#.....................#......................#
+##############################################
